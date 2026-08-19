@@ -684,6 +684,7 @@ Yosuke Ikegami,Yoshihiko Nakamura (Arxiv 2020)
 - [openpose](https://github.com/CMU-Perceptual-Computing-Lab/openpose)
 - [DensePose](https://github.com/facebookresearch/DensePose)
 - [ZedPose](https://github.com/BlankTec/zed-openpose)
+- [PoseTracker](https://github.com/Movelytics/react-native-pose-estimation) - React Native and Expo Go MoveNet pose estimation SDK for iOS and Android.
 
 ## Todo
 
